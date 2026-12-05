@@ -1,6 +1,6 @@
 {
   "name": "toolchain-riscv",
-  "version": "15.20200.260823",
+  "version": "1.150200.261027",
   "description": "WCH GNU toolchain for RISC-V (GCC 15.2.0), including GCC and newlib",
   "keywords": [
     "build tools",
@@ -14,7 +14,8 @@
   ],
   "license": "GPL-2.0-or-later",
   "system": [
-    "windows_amd64"
+    "windows_amd64",
+    "windows_x86"
   ],
   "repository": {
     "type": "git",
